@@ -14,16 +14,13 @@ Kuna see on meie esimene projekt koos, siis kindlasti suudame palju eksida, aga 
 - *Roll:* Projekti juht, vastutaja
 - *Lühitutvustus:* Esimese aasta IT tudeng, self-made millionaire, philantrophist
 
-### [Teise liikme nimi]
-- *Roll:* [Teise liikme roll projekti juures]
-- *Lühitutvustus:* [Paar lauset teise liikme kohta, näiteks oskuste, huvide või eesmärkide kohta]
+### nimi
+- *Roll:* 
+- *Lühitutvustus:* 
 
-### [Kolmanda liikme nimi]
-- *Roll:* [Kolmanda liikme roll projekti juures]
-- *Lühitutvustus:* [Paar lauset kolmanda liikme kohta, näiteks oskuste, huvide või eesmärkide kohta]
+### nimi
+- *Roll:*
+- *Lühitutvustus:* 
 
-## Projekti Eesmärk
-
-Meie eesmärk on mitte ainult luua tõhus ja tipptasemel projekt, vaid ka õppida ja kasvada selle protsessi käigus. Oleme avatud uutele ideedele ja väljakutsetele ning oleme pühendunud pakkuma parimat võimalikku panust meie ühisele eesmärgile.
 
 Täname, et olete meiega! Jälgige meie projekti arengut ja võtke meiega ühendust, kui teil on küsimusi või tagasisidet.
