@@ -15,8 +15,8 @@ Kuna see on meie esimene projekt koos, siis kindlasti suudame palju eksida, aga 
 - *Lühitutvustus:* Esimese aasta IT tudeng, self-made millionaire, philantrophist
 
 ### Marttis Ladev
-- *Roll: Arendaja * 
-- *Lühitutvustus: 21 aastat vana, esimese aasta IT tudeng, hard work & self-belief* 
+- Roll: Arendaja  
+- Lühitutvustus: 21 aastat vana, esimese aasta IT tudeng, hard work & self-belief*
 
 ### nimi
 - *Roll:*
