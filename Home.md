@@ -14,13 +14,13 @@ Kuna see on meie esimene projekt koos, siis kindlasti suudame palju eksida, aga 
 - *Roll:* Projekti juht, vastutaja
 - *Lühitutvustus:* Esimese aasta IT tudeng, self-made millionaire, philantrophist
 
-### nimi
-- *Roll:* 
-- *Lühitutvustus:* 
+### Marttis Ladev
+- *Roll: Arendaja * 
+- *Lühitutvustus: 21 aastat vana, esimese aasta IT tudeng, hard work & self-belief* 
 
-### Mihkel Tõnisson
-- *Roll:* Arenev Arendaja
-- *Lühitutvustus:* Esimese aasta IT tudeng
+### nimi
+- *Roll:*
+- *Lühitutvustus:* 
 
 
 Täname, et olete meiega! Jälgige meie projekti arengut ja võtke meiega ühendust, kui teil on küsimusi või tagasisidet.
