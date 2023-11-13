@@ -18,9 +18,9 @@ Kuna see on meie esimene projekt koos, siis kindlasti suudame palju eksida, aga 
 - *Roll:* 
 - *Lühitutvustus:* 
 
-### nimi
-- *Roll:*
-- *Lühitutvustus:* 
+### Mihkel Tõnisson
+- *Roll:* Arenev Arendaja
+- *Lühitutvustus:* Esimese aasta IT tudeng
 
 
 Täname, et olete meiega! Jälgige meie projekti arengut ja võtke meiega ühendust, kui teil on küsimusi või tagasisidet.
